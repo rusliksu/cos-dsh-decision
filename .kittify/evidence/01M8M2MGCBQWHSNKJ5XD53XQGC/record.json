@@ -1,0 +1,8 @@
+{
+  "event": "completed",
+  "invocation_id": "01M8M2MGCBQWHSNKJ5XD53XQGC",
+  "completed_at": "2026-11-29T16:38:54.183085+00:00",
+  "outcome": "done",
+  "closed_by": "agent",
+  "evidence_ref": "decisions/2026-11-29-cos-dsh.md"
+}
