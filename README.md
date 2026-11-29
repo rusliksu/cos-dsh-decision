@@ -3,6 +3,8 @@
 Governed-запись решения: можно ли подключить дешёвую подписку ChatGPT к DeepSeek Harness через
 [Chat On Steroids](https://github.com/totec448-spec/chat-on-steroids).
 
+**Опубликовано:** [github.com/rusliksu/cos-dsh-decision](https://github.com/rusliksu/cos-dsh-decision)
+
 ## Итог
 
 **Решение: не подключать.** CoS не даёт дополнительной квоты (квоты чата и Codex общие), требует
